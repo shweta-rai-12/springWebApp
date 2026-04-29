@@ -1,0 +1,21 @@
+1. All the annotations : Component, controller, RequestMapping, GetMapping({}, @PathVariable),
+ POstMapping(RequestBody) Autowired, Service
+
+2. Diff between Spring(Configure everything in <bean> in xml file) & Spring boot auto-configured,
+Inbuilt server, dependency
+
+3.  RestController -
+   .GetMapping({}, @PathVariable)
+   .PostMapping(@RequestBody)
+   .PutMapping(@RequestBody)
+   .DeleteMapping({},@PathVariable)
+
+4. Spring Data JPA - Java Persistence API - Manages DB config, connection
+
+5. H2 - Database - Repository - @Entity(for creating a Table) - @Id - For Primary Key
+
+6. IoC & DI -> Inversion of control is a principle where we the developer, do not have to worry about the creation and management of objects.
+The control is inverted and given to the Spring framework.
+Dependency Injection is a design pattern that allows us to inject dependencies into a class rather than creating them within the class.
+This promotes loose coupling and makes the code more testable and maintainable.
+
